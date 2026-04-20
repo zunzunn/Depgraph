@@ -1,0 +1,8 @@
+{
+  "name": "@scope/web",
+  "version": "1.0.0",
+  "dependencies": {
+    "@scope/shared": "1.0.0",
+    "@scope/ui": "1.0.0"
+  }
+}
